@@ -1,0 +1,8 @@
+node_modules/
+data/
+files/*
+!files/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
+.env
